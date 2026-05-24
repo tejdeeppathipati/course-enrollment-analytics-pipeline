@@ -175,13 +175,3 @@ The pipeline validates:
 - Negative course credits or section capacity
 
 These checks help ensure that the reporting layer is built on consistent, trustworthy data.
-
-## Resume Alignment
-
-This project demonstrates experience with designing an end-to-end analytics workflow:
-
-- Relational database design for academic enrollment data
-- Python ETL development for cleaning, validation, and loading
-- SQL reporting for business-style analytics questions
-- Power BI dashboard planning and extract preparation
-- Data quality testing for reliable analytics outputs
